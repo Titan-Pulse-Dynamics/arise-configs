@@ -7,7 +7,7 @@ This project is derived from the OreSat Configs project developed by Portland St
 Original project:
 https://github.com/oresat/oresat-configs
 
-License:
+Original License:
 GNU General Public License v3.0
 
 TPD modifications are identified in CHANGELOG.md and the relevant files and documentation.
