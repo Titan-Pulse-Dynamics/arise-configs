@@ -1,3 +1,17 @@
+# ARISE Configs
+
+Configuration files for ARISE missions.
+
+This project is derived from the OreSat Configs project developed by Portland State Aerospace Society.
+
+Original project:
+https://github.com/oresat/oresat-configs
+
+License:
+GNU General Public License v3.0
+
+TPD modifications are identified in CHANGELOG.md and the relevant files and documentation.
+
 # OreSat Configs
 
 Firmware/software configurations for OreSat missions.
